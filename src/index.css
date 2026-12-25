@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-forest-950: #0c2419;
+  --color-forest-900: #143a2a;
+  --color-forest-800: #1d4d38;
+  --color-forest-700: #28644a;
+  --color-forest-600: #367d5e;
+  --color-forest-100: #e7f0eb;
+  --color-forest-50: #f3f7f5;
+
+  --color-gold-700: #876b2c;
+  --color-gold-600: #a18037;
+  --color-gold-500: #b59449;
+  --color-gold-200: #e8dbb9;
+  --color-gold-100: #f4eedc;
+  --color-gold-50: #fbf8ef;
+
+  --color-paper-canvas: #fafbf9;
+  --color-paper-border: #dfe6e1;
+  --color-paper-ink: #13221b;
+  --color-paper-muted: #52635a;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    color: var(--color-paper-ink);
+    background-color: var(--color-paper-canvas);
+  }
+
+  h1,
+  h2,
+  .font-editorial {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-forest-700);
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle legal scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd6cf;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9fb0a6;
+}
